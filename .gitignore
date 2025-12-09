@@ -1,0 +1,20 @@
+# Environment files
+.env
+backend/.env
+frontend/.env
+
+# Node
+node_modules/
+dist/
+build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Logs
+*.log
+
+# System
+.DS_Store
