@@ -1,9 +1,112 @@
-body { font-family: Inter, Arial, sans-serif; margin: 20px; background:#f6f8fa; }
-.container { max-width: 1000px; margin: 0 auto; }
-.header { display:flex; gap:12px; align-items:center; margin-bottom:16px; }
-.input { padding:8px 10px; font-size:16px; border-radius:6px; border:1px solid #ddd; }
-.button { padding:8px 12px; border-radius:6px; background:#2563eb; color:white; border:none; cursor:pointer; }
-.card { background:white; padding:12px; border-radius:8px; box-shadow:0 1px 4px rgba(0,0,0,0.06); margin-bottom:8px; display:flex; justify-content:space-between; align-items:center; }
-.card .left { max-width:80%; }
-.small { font-size:13px; color:#555; }
-.controls { display:flex; gap:8px; align-items:center; }
+body {
+  margin: 0;
+  padding: 0;
+  background: #f3f4f6;
+  font-family: Inter, Arial, sans-serif;
+  background: #f5f6f8;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 40px;
+  margin-top: 10px;
+}
+
+.dashboard-header h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1f2937; /* Dark gray */
+  margin-bottom: 6px;
+}
+
+.dashboard-header p {
+  font-size: 17px;
+  color: #6b7280; /* Muted gray */
+  margin-top: 0;
+}
+
+
+.input-section {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+
+.input {
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  background: white;
+  font-size: 16px;
+  width: 320px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  transition: 0.2s;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+
+.button {
+  padding: 10px 18px;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.button:hover {
+  background: #1d4ed8;
+}
+
+.message-bar {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #374151;
+  font-size: 15px;
+}
+
+.cards-container {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+
+.card {
+  background: #ffffff;
+  padding: 20px 24px;
+  border-radius: 14px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 14px rgba(0,0,0,0.12);
+}
+
+
+.small {
+  font-size: 14px;
+  color: #6b7280;
+}

@@ -21,9 +21,17 @@ export default function CountryInput({ onIngestDone, setMessage }) {
   }
 
   return (
-    <div className="header">
-      <input className="input" placeholder="Enter country (e.g. India)" value={country} onChange={e=>setCountry(e.target.value)} />
-      <button className="button" onClick={handleIngest} disabled={loading}>{loading ? "Ingesting..." : "Ingest & Fetch"}</button>
-    </div>
-  );
+    <>
+        <input
+        className="input"
+        placeholder="Enter country (e.g., India)"
+        value={country}
+        onChange={(e) => setCountry(e.target.value)}
+        />
+        <button className="button" onClick={handleIngest} disabled={loading}>
+        {loading ? "Loading..." : "Fetch"}
+        </button>
+    </>
+    );
+
 }

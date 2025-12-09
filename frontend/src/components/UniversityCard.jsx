@@ -152,18 +152,46 @@ export default function UniversityCard({ uni }) {
 
 
   return (
-    <div className="card" style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-      <div className="left" style={{ maxWidth: "80%" }}>
-        <div style={{ fontWeight: 700 }}>{uni.name}</div>
-        <div className="small">
-          <a href={uni.web_page} target="_blank" rel="noreferrer">{uni.web_page}</a>
+    <div className="card">
+    <div className="left">
+        
+        {/* University Name */}
+        <div style={{ 
+        fontWeight: 700, 
+        fontSize: "18px", 
+        color: "#111827" 
+        }}>
+        {uni.name}
         </div>
-        <div className="small">State / Province: {uni.state_province || "—"}</div>
-      </div>
 
-      <div className="controls">
-        <button className="button" onClick={downloadCard}>Download JPEG</button>
-      </div>
+        {/* Website */}
+        <div style={{ 
+        marginTop: "6px", 
+        fontSize: "14px" 
+        }}>
+        <a 
+            href={uni.web_page} 
+            target="_blank" 
+            rel="noreferrer"
+            style={{ color: "#2563eb" }}
+        >
+            {uni.web_page}
+        </a>
+        </div>
+
+        {/* Province */}
+        <div style={{ 
+        marginTop: "6px", 
+        fontSize: "15px", 
+        color: "#374151" 
+        }}>
+        State / Province: {uni.state_province || "—"}
+        </div>
+
     </div>
+
+    <button className="button" onClick={downloadCard}>Download JPEG</button>
+    </div>
+
   );
 }
